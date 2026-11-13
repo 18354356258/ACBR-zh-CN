@@ -1,0 +1,255 @@
+{
+  "version": "3.26.3",
+  "date": "2026-11-13T02:31:17.704Z",
+  "fit_mode": 0,
+  "zoom_scale": 100,
+  "page_mode": 0,
+  "hotspots_mode": 1,
+  "maximize": false,
+  "fullScreen": false,
+  "width": 1280,
+  "height": 720,
+  "on_quit_state": 1,
+  "history_capacity": 50,
+  "pagesCacheSize": 32,
+  "showMenuBar": true,
+  "showToolBar": true,
+  "showScrollBar": true,
+  "showPageNumber": true,
+  "showClock": false,
+  "showAudioPlayer": false,
+  "showSystemMonitor": false,
+  "showBattery": false,
+  "showLoadingIndicator": true,
+  "loadLastOpened": true,
+  "autoOpen": 0,
+  "cursorVisibility": 0,
+  "zoomDefault": 2,
+  "zoomFileLoading": 0,
+  "pageModeDefault": 3,
+  "pageModeFileLoading": 0,
+  "loadingIndicatorBG": 1,
+  "loadingIndicatorIconSize": 0,
+  "loadingIndicatorIconPos": 0,
+  "layoutClock": 2,
+  "clockFormat": 0,
+  "layoutPageNum": 4,
+  "layoutAudioPlayer": 0,
+  "layoutBattery": 0,
+  "epubBookType": 0,
+  "rememberEpubBookType": true,
+  "epubEbook": {
+    "customSize": false,
+    "width": 800,
+    "height": 1100,
+    "margin": 80,
+    "fontSize": 22,
+    "dpi": 144,
+    "customColors": false,
+    "colorText": "#000000",
+    "colorBg": "#ffffff"
+  },
+  "pdfReadingDpi": 200,
+  "cbrCreation": 0,
+  "turnPageOnScrollBoundary": false,
+  "turnPageOnScrollBoundaryLockTimeMs": 200,
+  "turnPageOnScrollBoundarySettleTimeMs": 500,
+  "turnPageOnScrollScrollBlockTimeMs": 0,
+  "filterMode": 0,
+  "customFilters": [
+    {
+      "name": "ACBR Old Paper",
+      "invert": 0,
+      "rotateHue": 0,
+      "gamma": 1,
+      "blackLevel": 0,
+      "whiteLevel": 1,
+      "brightness": 0.8,
+      "contrast": 1,
+      "saturation": 0.9,
+      "sepia": 0.4
+    },
+    {
+      "name": "ACBR Grayscale",
+      "invert": 0,
+      "rotateHue": 0,
+      "gamma": 1,
+      "blackLevel": 0,
+      "whiteLevel": 1,
+      "brightness": 1,
+      "contrast": 1,
+      "saturation": 0,
+      "sepia": 0
+    },
+    {
+      "name": "ACBR Invert",
+      "invert": 0.9,
+      "rotateHue": 180,
+      "gamma": 1,
+      "blackLevel": 0,
+      "whiteLevel": 1,
+      "brightness": 0.9,
+      "contrast": 1,
+      "saturation": 1,
+      "sepia": 0
+    }
+  ],
+  "toolbarDirection": 0,
+  "homeScreen": {
+    "latestPosition": 0,
+    "latestMaxRows": 10,
+    "latestMaxRowsCollapsed": 2,
+    "favoritesMaxRowsCollapsed": 2,
+    "otherMaxRowsCollapsed": 2,
+    "showBgImg": true
+  },
+  "pagesDirection": 0,
+  "mouseButtonQuickMenu": 1,
+  "systemMonitorScale": 1,
+  "logToFile": false,
+  "checkUpdatesOnStart": 3,
+  "checkUpdatesNotify": 0,
+  "checkUpdatesLastDate": "2026-11-13T01:59:20.885Z",
+  "checkUpdatesLastVersionFound": "3.26.3",
+  "navKeys": {
+    "scrollUp": [
+      "w",
+      "ArrowUp"
+    ],
+    "scrollDown": [
+      "s",
+      "ArrowDown"
+    ],
+    "scrollLeft": [
+      "a"
+    ],
+    "scrollRight": [
+      "d"
+    ],
+    "changePageNext": [
+      "PageDown"
+    ],
+    "changePagePrev": [
+      "PageUp"
+    ],
+    "changePageRight": [
+      "ArrowRight"
+    ],
+    "changePageLeft": [
+      "ArrowLeft"
+    ],
+    "changePageFirst": [
+      "Home"
+    ],
+    "changePageLast": [
+      "End"
+    ],
+    "changePageMode": [
+      "Control+y"
+    ],
+    "zoomInPage": [
+      "+"
+    ],
+    "zoomOutPage": [
+      "-"
+    ],
+    "zoomResetPage": [
+      "Control+0"
+    ],
+    "toggleFullScreen": [
+      "F11"
+    ],
+    "toggleScrollBar": [
+      "Control+b"
+    ],
+    "toggleToolBar": [
+      "Control+t"
+    ],
+    "togglePageNumber": [
+      "Control+p"
+    ],
+    "toggleClock": [
+      "Control+j"
+    ],
+    "toggleBatteryStatus": [
+      "Control+l"
+    ],
+    "toggleMediaPlayer": [
+      "Control+m"
+    ],
+    "openFile": [
+      "Control+o"
+    ],
+    "history": [
+      "Control+h"
+    ],
+    "quickMenu": [
+      "F1"
+    ],
+    "fileProperties": [
+      "F2"
+    ],
+    "quit": [
+      "Control+q"
+    ]
+  },
+  "navButtons": {
+    "scrollUp": [
+      "RS_UP"
+    ],
+    "scrollDown": [
+      "RS_DOWN"
+    ],
+    "scrollLeft": [
+      "RS_LEFT"
+    ],
+    "scrollRight": [
+      "RS_RIGHT"
+    ],
+    "changePageRight": [
+      "RB"
+    ],
+    "changePageLeft": [
+      "LB"
+    ],
+    "changePageNext": [
+      "BACK+RB"
+    ],
+    "changePagePrev": [
+      "BACK+LB"
+    ],
+    "changePageFirst": [
+      "BACK+A"
+    ],
+    "changePageLast": [
+      "BACK+Y"
+    ],
+    "changePageMode": [
+      "BACK+X"
+    ],
+    "zoomInPage": [
+      "RT"
+    ],
+    "zoomOutPage": [
+      "LT"
+    ],
+    "zoomResetPage": [
+      "RS_PRESS"
+    ],
+    "toggleFullScreen": [
+      "LS_PRESS"
+    ],
+    "quickMenu": [
+      "START"
+    ]
+  },
+  "locale": "zh-CN",
+  "theme": "acbr-light",
+  "themeTimeStart": "07:00",
+  "themeTimeEnd": "19:00",
+  "loadExternalThemes": false,
+  "loadExternalLocalizations": true,
+  "linuxEnforceGslice": false,
+  "toolGutUseCache": true,
+  "experimentalForceMultimonitorSize": 0
+}

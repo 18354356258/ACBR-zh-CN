@@ -1,0 +1,37 @@
+# 依赖与构建产物（不纳入版本库）
+node_modules/
+dist/
+build/
+*.exe
+*.msi
+*.asar
+*.pak
+*.dll
+*.node
+
+# 大体积二进制（走 Releases 分发，不进 git 历史）
+*.zip
+*.7z
+*.rar
+ACBR_Windows.zip
+ACBR_简体中文版_*.zip
+
+# 中间产物
+*.log
+*.tmp
+*.bak
+*.bak_*
+publish/
+bin/
+obj/
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*~
