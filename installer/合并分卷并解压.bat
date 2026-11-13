@@ -13,7 +13,7 @@ echo.
 
 cd /d "%~dp0"
 
-set "BASE=ACBR_简体中文版_v3.26.3.zip"
+set "BASE=ACBR_zh-CN_v3.26.3.zip"
 set "OUT=%BASE%"
 
 if not exist "%BASE%.001" (

@@ -41,10 +41,10 @@ ACBR 是一款开源漫画阅读器，支持 **CBZ / CBR / CB7 / PDF / EPUB**，
 到 [Releases](../../releases) 下载 **4 个分卷**（Gitee 附件单文件限 100 MB，所以切成了卷）：
 
 ```
-ACBR_简体中文版_v3.26.3.zip.001
-ACBR_简体中文版_v3.26.3.zip.002
-ACBR_简体中文版_v3.26.3.zip.003
-ACBR_简体中文版_v3.26.3.zip.004
+ACBR_zh-CN_v3.26.3.zip.001
+ACBR_zh-CN_v3.26.3.zip.002
+ACBR_zh-CN_v3.26.3.zip.003
+ACBR_zh-CN_v3.26.3.zip.004
 ```
 
 放到**同一个文件夹**里，双击 **`合并分卷并解压.bat`**（也在这个 Release 里）。
@@ -63,7 +63,7 @@ ACBR_简体中文版_v3.26.3.zip.004
 
 > **没有 `合并分卷并解压.bat`？** 用命令行合并也一样：
 > ```cmd
-> copy /b ACBR_简体中文版_v3.26.3.zip.001 + ACBR_简体中文版_v3.26.3.zip.002 + ACBR_简体中文版_v3.26.3.zip.003 + ACBR_简体中文版_v3.26.3.zip.004 ACBR_简体中文版_v3.26.3.zip
+> copy /b ACBR_zh-CN_v3.26.3.zip.001 + ACBR_zh-CN_v3.26.3.zip.002 + ACBR_zh-CN_v3.26.3.zip.003 + ACBR_zh-CN_v3.26.3.zip.004 ACBR_zh-CN_v3.26.3.zip
 > ```
 
 **已经装过 ACBR？** 双击 `只装中文语言包.bat`，只加语言、不动程序。
