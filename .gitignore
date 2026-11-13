@@ -35,3 +35,6 @@ desktop.ini
 .idea/
 *.swp
 *~
+
+# Release 上传暂存
+_release/
