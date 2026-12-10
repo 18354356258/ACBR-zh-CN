@@ -1,4 +1,4 @@
-﻿# ACBR 简体中文版
+# ACBR 简体中文版
 
 **简体中文** | [English](README.en.md)
 
@@ -40,17 +40,17 @@ ACBR 是一款开源漫画阅读器，支持 **CBZ / CBR / CB7 / PDF / EPUB**，
 
 ### 方式一：一键安装包（推荐给普通用户）
 
-到 [Releases](https://github.com/18354356258/ACBR-zh-CN/releases/latest) 下载 **4 个分卷 + 合并脚本**：
+到 **Releases** 页下载这 4 个分卷（Gitee 单附件限 100 MB，所以切成了卷）：
 
 ```
 ACBR_zh-CN_v3.26.3.zip.001   64.0 MB
 ACBR_zh-CN_v3.26.3.zip.002   64.0 MB
 ACBR_zh-CN_v3.26.3.zip.003   64.0 MB
 ACBR_zh-CN_v3.26.3.zip.004   11.9 MB
-merge-volumes-and-extract.bat
 ```
 
-全部放到**同一个文件夹**里，双击 **`merge-volumes-and-extract.bat`**。
+合并脚本见本仓库 [`installer/`](installer/) 目录（`合并分卷并解压.bat` / `merge-volumes-and-extract.bat`，
+GitHub 的 Release 里也附了一份）。把 **4 个分卷 + 合并脚本**放到**同一个文件夹**，双击运行脚本即可。
 
 脚本会自动合并、校验 SHA256、解压。校验值对不上就是下载不完整，重下就行。
 
