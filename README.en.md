@@ -40,16 +40,17 @@ This project fills that gap: a complete **Simplified Chinese language pack** cov
 
 ### Option 1 — One-click installer (recommended for end users)
 
-Download the **4 split volumes** from Releases:
+Download the **4 split volumes + the merge script** from [Releases](https://github.com/18354356258/ACBR-zh-CN/releases/latest):
 
 ```
-ACBR_zh-CN_v3.26.3.zip.001
-ACBR_zh-CN_v3.26.3.zip.002
-ACBR_zh-CN_v3.26.3.zip.003
-ACBR_zh-CN_v3.26.3.zip.004
+ACBR_zh-CN_v3.26.3.zip.001   64.0 MB
+ACBR_zh-CN_v3.26.3.zip.002   64.0 MB
+ACBR_zh-CN_v3.26.3.zip.003   64.0 MB
+ACBR_zh-CN_v3.26.3.zip.004   11.9 MB
+merge-volumes-and-extract.bat
 ```
 
-Put them in **the same folder** and double-click **`合并分卷并解压.bat`** (also included in the release).
+Put them all in **the same folder** and double-click **`merge-volumes-and-extract.bat`**.
 
 The script merges the volumes, verifies SHA256, and extracts. A checksum mismatch means the download is incomplete — just download again.
 
@@ -61,7 +62,7 @@ Then open the extracted `ACBR_简体中文版` folder and double-click **`安装
 
 Ready to use, fully in Chinese.
 
-> **Missing `合并分卷并解压.bat`?** You can merge from the command line:
+> **Prefer not to use the script?** You can merge from the command line:
 > ```cmd
 > copy /b ACBR_zh-CN_v3.26.3.zip.001 + ACBR_zh-CN_v3.26.3.zip.002 + ACBR_zh-CN_v3.26.3.zip.003 + ACBR_zh-CN_v3.26.3.zip.004 ACBR_zh-CN_v3.26.3.zip
 > ```

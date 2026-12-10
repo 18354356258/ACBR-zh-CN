@@ -40,16 +40,17 @@ ACBR 是一款开源漫画阅读器，支持 **CBZ / CBR / CB7 / PDF / EPUB**，
 
 ### 方式一：一键安装包（推荐给普通用户）
 
-到 [Releases](../../releases) 下载 **4 个分卷**（Gitee 附件单文件限 100 MB，所以切成了卷）：
+到 [Releases](https://github.com/18354356258/ACBR-zh-CN/releases/latest) 下载 **4 个分卷 + 合并脚本**：
 
 ```
-ACBR_zh-CN_v3.26.3.zip.001
-ACBR_zh-CN_v3.26.3.zip.002
-ACBR_zh-CN_v3.26.3.zip.003
-ACBR_zh-CN_v3.26.3.zip.004
+ACBR_zh-CN_v3.26.3.zip.001   64.0 MB
+ACBR_zh-CN_v3.26.3.zip.002   64.0 MB
+ACBR_zh-CN_v3.26.3.zip.003   64.0 MB
+ACBR_zh-CN_v3.26.3.zip.004   11.9 MB
+merge-volumes-and-extract.bat
 ```
 
-放到**同一个文件夹**里，双击 **`合并分卷并解压.bat`**（也在这个 Release 里）。
+全部放到**同一个文件夹**里，双击 **`merge-volumes-and-extract.bat`**。
 
 脚本会自动合并、校验 SHA256、解压。校验值对不上就是下载不完整，重下就行。
 
@@ -63,7 +64,7 @@ ACBR_zh-CN_v3.26.3.zip.004
 
 装完即用，界面全中文。
 
-> **没有 `合并分卷并解压.bat`？** 用命令行合并也一样：
+> **不想用脚本？** 用命令行合并也一样：
 > ```cmd
 > copy /b ACBR_zh-CN_v3.26.3.zip.001 + ACBR_zh-CN_v3.26.3.zip.002 + ACBR_zh-CN_v3.26.3.zip.003 + ACBR_zh-CN_v3.26.3.zip.004 ACBR_zh-CN_v3.26.3.zip
 > ```
