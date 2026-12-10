@@ -1,4 +1,6 @@
-# ACBR 简体中文版
+﻿# ACBR 简体中文版
+
+**简体中文** | [English](README.en.md)
 
 > **ACBR**（Advanced Comic Book Reader）简体中文语言包 + Windows 一键安装包
 >
